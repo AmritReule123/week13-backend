@@ -9,7 +9,7 @@ const bookRoute = require("./routes/bookRoute")
 const app = express();
 //connection.js loe import garya ko 
 require("./database/connection")
-app.use(express.json());
+app.use(express.json());  //DATA READ GARNA SEKAU CHHA 
 
 
 
