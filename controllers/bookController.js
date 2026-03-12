@@ -44,29 +44,29 @@ exports.deleteBook = async function (req,res) {
     }
 
     //EDIT THIS BOOK
-exports.editBook = async function (req, res) {
-try {
-    const id = req.params.id
-//k k update garnee tw
-const {bookName,price,bookAuthor,bookGenre} = req.body
-await books.update({bookName,price,bookAuthor,bookGenre},{
+exports.editBook = async function (req, res){
+try{
+const id = req.params.id;
+const {bookName, price, bookAuthor, bookGenre} = req.body
+await books.update({bookName, price, bookAuthor, bookGenre},{
     where : {
         id : id
     }
-    })
+})
 
         res.json({
             message: "Book updated successfully"
-        })
+        })        
 
-} catch (error) {
-    res,json({
-        message : "something went wrong"
+    }
+
+catch (error) {
+    res.json({
+        message: "somethig went wrong"
     })
 }
-
-    
 }
+
 
 
 // Fetch single book
